@@ -84,3 +84,30 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-beacon-office-goods-rush-expedite-fee:start -->
+## Rule: approve-beacon-office-goods-rush-expedite-fee
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-ESC-04`
+- **Created At:** 2026-12-07T23:54:07.011088+00:00
+
+### Rule Statement
+
+Approve invoices from Beacon Office Goods on OPEN purchase orders when the rush expedite fee is <= $200 USD and the invoice currency is USD.
+
+### Applicability
+
+- Vendor is Beacon Office Goods
+- Purchase order status is OPEN
+- Rush expedite fee is <= $200 USD
+- Invoice currency is USD
+
+### Exclusions
+
+- CLOSED purchase orders
+- Non-USD invoices
+- Rush expedite fees over $200 USD
+
+<!-- agent-gym:rule:approve-beacon-office-goods-rush-expedite-fee:end -->
