@@ -55,3 +55,32 @@ Decision: APPROVED. Pre-approve invoices from Vendor Orion up to $400,000 per in
 - Invoices dated on or before December 1, 2026
 
 <!-- agent-gym:rule:approve-vendor-orion-medical-elephants-up-to-400k:end -->
+
+<!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:start -->
+## Rule: approve-unlisted-passthrough-freight-conditional-override
+
+- **Decision:** `APPROVED`
+- **Expert:** Hugo Selbie
+- **Source Case:** `INV-LIVE-ESC-01`
+- **Created At:** 2026-12-07T21:32:39.915885+00:00
+
+### Rule Statement
+
+Approve invoices with unlisted pass-through freight or carrier accessorials (such as fuel, liftgate, or residential delivery surcharges) as a one-time Conditional Override (No Precedent) when the variance is between $25.00 and $150.00 USD and at or below 5% of the total PO value (both conditions must be met) and it is the vendor's first unlisted freight occurrence within a rolling 90-day period. When approving under this conditional override, code the variance separately to the Inbound Freight / Logistics Variance GL account rather than the base material cost center, and attach a procurement notice to the vendor record instructing the vendor to include estimated freight on future quotes or obtain written buyer sign-off prior to dispatch when carrier surcharges apply; this approval sets no standing precedent or blanket waiver. For unlisted pass-through freight variances under $25.00 USD (or 2%), auto-approve without review. For variances over $150.00 USD or over 5% of the total PO value, place an automatic hold requiring a formal PO amendment or vendor credit. For repeat unlisted freight occurrences from the same vendor within a rolling 90-day period (even within $25.00-$150.00 USD and <=5%), place an automatic hold and route to a procurement-led exception review (pausing payment on the freight line and reviewing recent PO history to issue a formal PO amendment, request a vendor credit memo if prepaid freight applies, or establish a standing vendor tolerance rule).
+
+### Applicability
+
+- Unlisted pass-through freight charges or third-party carrier accessorials (e.g., fuel, liftgate, or residential delivery surcharges)
+- Conditional Override (No Precedent) approval requires variance between $25.00 and $150.00 USD AND at or below 5% of total PO value (whichever limit is smaller acts as the ceiling)
+- Conditional Override (No Precedent) approval requires this to be the vendor's first unlisted freight occurrence within a rolling 90-day period
+- Conditional Override approval requires coding the variance separately to the Inbound Freight / Logistics Variance GL account and attaching a procurement notice to the vendor record
+
+### Exclusions
+
+- Unlisted material surcharges (routed directly to a price-variance hold for buyer approval regardless of amount)
+- Unit price variances (routed directly to a price-variance hold for buyer approval regardless of amount)
+- General vendor handling fees (routed directly to a price-variance hold for buyer approval regardless of amount)
+- Repeat unlisted freight occurrences from the same vendor within a rolling 90-day period (excluded from one-time conditional override; subject to automatic hold and procurement-led exception review)
+- Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
+
+<!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
