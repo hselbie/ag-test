@@ -84,26 +84,3 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
-
-<!-- agent-gym:rule:reject-acme-industrial-supply-over-1500-usd:start -->
-## Rule: reject-acme-industrial-supply-over-1500-usd
-
-- **Decision:** `REJECTED`
-- **Expert:** admin@hugoselbie.altostrat.com
-- **Source Case:** `INV-BT6-ESC-20FE80`
-- **Created At:** 2026-12-09T17:52:56.269190+00:00
-
-### Rule Statement
-
-Reject all invoices from vendor Acme Industrial Supply with a total amount greater than $1,500.00 USD, regardless of whether line items or amounts match the purchase order (overriding standard exact-match approval). Invoices from Acme Industrial Supply at or below $1,500.00 USD follow normal SOP.
-
-### Applicability
-
-- Vendor is Acme Industrial Supply
-- Invoice total amount is greater than $1,500.00 USD (regardless of PO match)
-
-### Exclusions
-
-- Invoices from Acme Industrial Supply with a total amount at or below $1,500.00 USD (follow normal SOP)
-
-<!-- agent-gym:rule:reject-acme-industrial-supply-over-1500-usd:end -->
