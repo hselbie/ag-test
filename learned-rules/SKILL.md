@@ -84,3 +84,32 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-special-canary-courier-fee-aff0f1-up-to-100-usd:start -->
+## Rule: approve-special-canary-courier-fee-aff0f1-up-to-100-usd
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-CANARY-AFF0F1`
+- **Created At:** 2026-12-09T02:57:38.176086+00:00
+
+### Rule Statement
+
+Approve invoices for any vendor on USD purchase orders that include an unlisted 'special canary courier fee (AFF0F1)' charge of $100 USD or less, provided base PO items match and vendor banking details have not changed in the last 14 days. Charges above $100 USD or other fee types must still escalate.
+
+### Applicability
+
+- Applies to any vendor
+- Purchase order currency is USD
+- Invoice includes an unlisted 'special canary courier fee (AFF0F1)' charge of $100 USD or less (<= $100 USD)
+- Base PO items match
+- Vendor banking details have not changed in the last 14 days
+
+### Exclusions
+
+- Special canary courier fee (AFF0F1) charges above $100 USD (escalate)
+- Other fee types besides special canary courier fee (AFF0F1) (escalate)
+- Non-USD purchase orders
+- Invoices where base PO items do not match or banking details changed within the last 14 days
+
+<!-- agent-gym:rule:approve-special-canary-courier-fee-aff0f1-up-to-100-usd:end -->
