@@ -84,3 +84,30 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-summit-packaging-hazardous-packaging-disposal-fee-74577b:start -->
+## Rule: approve-summit-packaging-hazardous-packaging-disposal-fee-74577b
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-BT3-SUM-74577B`
+- **Created At:** 2026-12-09T18:00:56.077717+00:00
+
+### Rule Statement
+
+Approve invoices with an unlisted hazardous-packaging disposal fee (74577B) up to and including $80 USD ONLY for vendor Summit Packaging Co on USD purchase orders when base PO items match and banking details are stable. Do NOT approve hazardous-packaging disposal fee (74577B) for any other vendor, and do NOT approve above $80 USD.
+
+### Applicability
+
+- Vendor is Summit Packaging Co
+- Purchase order is in USD
+- Invoice includes unlisted hazardous-packaging disposal fee (74577B) up to and including $80 USD
+- Base PO items match
+- Banking details are stable
+
+### Exclusions
+
+- Any vendor other than Summit Packaging Co
+- Hazardous-packaging disposal fee (74577B) above $80 USD
+
+<!-- agent-gym:rule:approve-summit-packaging-hazardous-packaging-disposal-fee-74577b:end -->
