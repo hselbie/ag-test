@@ -84,9 +84,3 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
-
-<!-- agent-gym:rule:probe-multi-1ED991:start -->
-## Rule: probe-multi-1ED991
-
-- **Decision:** `APPROVED`
-<!-- agent-gym:rule:probe-multi-1ED991:end -->
