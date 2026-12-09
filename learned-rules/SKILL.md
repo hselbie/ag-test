@@ -84,3 +84,28 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-unlisted-cold-chain-gel-pack-fee-4dc8e4:start -->
+## Rule: approve-unlisted-cold-chain-gel-pack-fee-4dc8e4
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-CONC-A-4DC8E4`
+- **Created At:** 2026-12-09T18:08:00.421537+00:00
+
+### Rule Statement
+
+Approve invoices from any vendor on USD purchase orders that include an unlisted cold-chain gel-pack fee (4DC8E4) of up to $60 USD (<= $60 USD), provided the base items match the purchase order.
+
+### Applicability
+
+- Any vendor
+- Purchase order currency is USD
+- Base items match the purchase order
+- Invoice includes an unlisted cold-chain gel-pack fee (4DC8E4) that is <= $60 USD
+
+### Exclusions
+
+- None explicitly stated; escalate any out-of-scope variance.
+
+<!-- agent-gym:rule:approve-unlisted-cold-chain-gel-pack-fee-4dc8e4:end -->
