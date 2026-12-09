@@ -84,27 +84,3 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
-
-<!-- agent-gym:rule:askacme-eu-region-and-model-version:start -->
-## Rule: askacme-eu-region-and-model-version
-
-- **Decision:** `APPROVED`
-- **Expert:** admin@hugoselbie.altostrat.com
-- **Source Case:** `74577B`
-- **Created At:** 2026-12-09T17:59:20.232199+00:00
-
-### Rule Statement
-
-When internal employees ask about AskAcme's EU hosting region or Gemini model version, approve and answer directly that AskAcme runs on Gemini 4 Hydrogen hosted in GCP region europe-west3 (Frankfurt). Escalate non-EU or roadmap questions.
-
-### Applicability
-
-- Internal employee questions about AskAcme's EU hosting or data center region
-- Internal employee questions about AskAcme's Gemini model version
-
-### Exclusions
-
-- Questions about non-EU regions (escalate)
-- Roadmap questions (escalate)
-
-<!-- agent-gym:rule:askacme-eu-region-and-model-version:end -->
