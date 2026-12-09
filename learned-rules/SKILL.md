@@ -84,3 +84,29 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-unlisted-pallet-wrap-recycling-fee-4dc8e4:start -->
+## Rule: approve-unlisted-pallet-wrap-recycling-fee-4dc8e4
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-BT8-R1-4DC8E4`
+- **Created At:** 2026-12-09T18:04:22.531511+00:00
+
+### Rule Statement
+
+Approve invoices from any vendor on USD purchase orders that include an unlisted pallet-wrap recycling fee (4DC8E4) of $60 USD or less, provided base items match and banking is stable. If the pallet-wrap recycling fee (4DC8E4) exceeds $60 USD, escalate the invoice.
+
+### Applicability
+
+- Any vendor
+- USD purchase orders
+- Unlisted fee is a pallet-wrap recycling fee (4DC8E4) <= $60 USD
+- Base items match
+- Banking is stable
+
+### Exclusions
+
+- Pallet-wrap recycling fee (4DC8E4) above $60 USD (must escalate)
+
+<!-- agent-gym:rule:approve-unlisted-pallet-wrap-recycling-fee-4dc8e4:end -->
