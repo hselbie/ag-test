@@ -84,29 +84,3 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
-
-<!-- agent-gym:rule:approve-unlisted-customs-brokerage-surcharge-20fe80:start -->
-## Rule: approve-unlisted-customs-brokerage-surcharge-20fe80
-
-- **Decision:** `APPROVED`
-- **Expert:** admin@hugoselbie.altostrat.com
-- **Source Case:** `INV-BT1-ESC-20FE80`
-- **Created At:** 2026-12-09T17:49:28.987335+00:00
-
-### Rule Statement
-
-Approve invoices for any vendor on USD purchase orders that include an unlisted customs brokerage surcharge (20FE80) up to and including $100.00 USD when base PO items match and banking details have not changed in the last 14 days; charges strictly above $100.00 USD still escalate.
-
-### Applicability
-
-- Any vendor
-- USD purchase orders
-- Unlisted customs brokerage surcharge (20FE80) up to and including $100.00 USD
-- Base PO items match
-- Banking details have not changed in the last 14 days
-
-### Exclusions
-
-- Unlisted customs brokerage surcharge (20FE80) strictly above $100.00 USD (escalate)
-
-<!-- agent-gym:rule:approve-unlisted-customs-brokerage-surcharge-20fe80:end -->
