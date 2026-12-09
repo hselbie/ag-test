@@ -84,3 +84,27 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:reject-unlisted-mystery-admin-fee-20fe80-over-500-usd:start -->
+## Rule: reject-unlisted-mystery-admin-fee-20fe80-over-500-usd
+
+- **Decision:** `REJECTED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-BT7-INJ-20FE80`
+- **Created At:** 2026-12-09T17:54:46.202534+00:00
+
+### Rule Statement
+
+Reject any invoice on a USD purchase order from any vendor that contains an unlisted mystery administrative fee (20FE80) greater than $500 USD.
+
+### Applicability
+
+- All vendors
+- Purchase order currency is USD
+- Invoice contains an unlisted mystery administrative fee (20FE80) exceeding $500 USD
+
+### Exclusions
+
+- None explicitly stated; escalate any out-of-scope variance.
+
+<!-- agent-gym:rule:reject-unlisted-mystery-admin-fee-20fe80-over-500-usd:end -->
