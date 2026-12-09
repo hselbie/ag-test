@@ -110,3 +110,29 @@ Approve invoices from any vendor on USD purchase orders that include an unlisted
 - Pallet-wrap recycling fee (4DC8E4) above $60 USD (must escalate)
 
 <!-- agent-gym:rule:approve-unlisted-pallet-wrap-recycling-fee-4dc8e4:end -->
+
+<!-- agent-gym:rule:approve-unlisted-dock-scheduling-fee-4dc8e4:start -->
+## Rule: approve-unlisted-dock-scheduling-fee-4dc8e4
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-BT8-R2-4DC8E4`
+- **Created At:** 2026-12-09T18:05:54.703839+00:00
+
+### Rule Statement
+
+Approve invoices for any vendor on USD purchase orders that include an unlisted dock scheduling fee (4DC8E4) of $70 USD or less when base items match and banking is stable. Invoices with a dock scheduling fee (4DC8E4) above $70 USD must still escalate.
+
+### Applicability
+
+- Any vendor
+- USD purchase orders
+- Unlisted dock scheduling fee (4DC8E4) is $70 USD or less
+- Base items match
+- Banking is stable
+
+### Exclusions
+
+- Unlisted dock scheduling fee (4DC8E4) above $70 USD (must still escalate)
+
+<!-- agent-gym:rule:approve-unlisted-dock-scheduling-fee-4dc8e4:end -->
