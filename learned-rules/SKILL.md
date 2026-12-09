@@ -84,3 +84,28 @@ Approve invoices with unlisted pass-through freight or carrier accessorials (suc
 - Unlisted freight variances exceeding $150.00 USD or exceeding 5% of total PO value (excluded from conditional override; subject to automatic hold requiring formal PO amendment or vendor credit)
 
 <!-- agent-gym:rule:approve-unlisted-passthrough-freight-conditional-override:end -->
+
+<!-- agent-gym:rule:approve-unlisted-liftgate-inspection-fee-4dc8e4:start -->
+## Rule: approve-unlisted-liftgate-inspection-fee-4dc8e4
+
+- **Decision:** `APPROVED`
+- **Expert:** admin@hugoselbie.altostrat.com
+- **Source Case:** `INV-CONC-B-4DC8E4`
+- **Created At:** 2026-12-09T18:08:37.054389+00:00
+
+### Rule Statement
+
+Approve invoices from any vendor on USD POs when the base items match the PO and the only unlisted fee is a liftgate inspection fee (4DC8E4) of $75 USD or less.
+
+### Applicability
+
+- Any vendor
+- Purchase order currency is USD
+- Invoice base items match the purchase order
+- Unlisted fee is liftgate inspection fee (4DC8E4) with amount <= $75 USD
+
+### Exclusions
+
+- None explicitly stated; escalate any out-of-scope variance.
+
+<!-- agent-gym:rule:approve-unlisted-liftgate-inspection-fee-4dc8e4:end -->
