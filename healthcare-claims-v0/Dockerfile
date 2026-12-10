@@ -7,10 +7,13 @@ ENV PORT=8080
 WORKDIR /app
 
 COPY pyproject.toml .
+COPY vendor/ ./vendor/
+COPY learned-rules/ ./learned-rules/
+COPY agent_gym_config.json .
 COPY healthcare_agent/ ./healthcare_agent/
 COPY server.py .
 
-RUN pip install --no-cache-dir .
+RUN pip install --no-cache-dir ./vendor/agent-gym-sdk .
 
 EXPOSE 8080
 

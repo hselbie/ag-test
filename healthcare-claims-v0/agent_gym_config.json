@@ -1,0 +1,7 @@
+{
+  "gym_url": "https://agent-gym-healthcare-3hxq7on6za-uc.a.run.app",
+  "rules_path": "learned-rules",
+  "github_repo": "hselbie/ag-test",
+  "github_branch": "main",
+  "agent_principal": "principal://agents.global.org-576446940002.system.id.goog/resources/run/projects/473135556020/locations/us-central1/services/healthcare-agent-gym"
+}

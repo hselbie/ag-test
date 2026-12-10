@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Standalone Healthcare Claims Adjudication ADK agent"
 requires-python = ">=3.11"
 dependencies = [
+    "agent-gym-sdk",
     "fastapi>=0.115.0",
     "google-adk>=2.0.0",
     "uvicorn[standard]>=0.32.0",
@@ -15,3 +16,11 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 include = ["healthcare_agent*"]
+
+[tool.uv.workspace]
+members = [
+    "vendor/agent-gym-sdk",
+]
+
+[tool.uv.sources]
+agent-gym-sdk = { workspace = true }

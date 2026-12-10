@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-gym-sdk"
+version = "0.1.0"
+description = "Minimal Agent Gym Phase 0 client SDK (ADK plugin, framework-agnostic skill sync, and GCP OIDC auth)."
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=2.0.0",
+    "google-auth>=2.62.0",
+    "mcp>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["sdk*"]
+
+[tool.setuptools.package-data]
+sdk = ["skills/agent-gym-escalation/SKILL.md"]

@@ -12,15 +12,14 @@ from google.adk.sessions import InMemorySessionService
 from google.genai import types
 from pydantic import BaseModel
 
-from healthcare_agent.agent import root_agent
+from healthcare_agent.agent import app as adk_app, root_agent
 from healthcare_agent.tools import AUDIT_FLAGS, DECISIONS_LEDGER, SYNTHETIC_CLAIMS
 
 APP_NAME = "healthcare_agent"
 fastapi_app = FastAPI(title="Apex Health Operations Agent")
 session_service = InMemorySessionService()
 runner = Runner(
-    agent=root_agent,
-    app_name=APP_NAME,
+    app=adk_app,
     session_service=session_service,
 )
 

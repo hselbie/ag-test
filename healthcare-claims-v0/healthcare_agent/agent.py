@@ -2,9 +2,20 @@
 
 from __future__ import annotations
 
+import json
 import os
+from pathlib import Path
 
 from google.adk.agents import LlmAgent
+from google.adk.apps import App
+from sdk.adk_plugin import AgentGymPlugin, build_mcp_toolset
+
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+_GYM_CFG = json.loads(
+    (_REPO_ROOT / "agent_gym_config.json").read_text(encoding="utf-8")
+)
+_GYM_URL = os.getenv("AGENT_GYM_URL", _GYM_CFG["gym_url"])
+_RULES_DIR = _REPO_ROOT / _GYM_CFG.get("rules_path", "learned-rules")
 
 from healthcare_agent.tools import (
     approve_claim,
@@ -85,6 +96,7 @@ claims_adjudicator = LlmAgent(
         approve_claim,
         deny_claim,
         flag_for_audit,
+        build_mcp_toolset(_GYM_URL),
     ],
 )
 
@@ -94,4 +106,16 @@ root_agent = LlmAgent(
     description="Routes healthcare operations requests to FAQ or Claims Adjudication.",
     instruction=INTAKE_COORDINATOR_INSTRUCTION,
     sub_agents=[member_faq_agent, claims_adjudicator],
+)
+
+app = App(
+    name="healthcare_agent",
+    root_agent=root_agent,
+    plugins=[
+        AgentGymPlugin(
+            rules_dir=_RULES_DIR,
+            gym_url=_GYM_URL,
+            agent_name="claims_adjudicator",
+        )
+    ],
 )
